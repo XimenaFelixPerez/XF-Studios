@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mis XV años</title>
+<meta name="claude:search" content="Invitación digital interactiva de XV años para un niño. Página vertical con portada, contador regresivo, galería de fotos, ceremonia, recepción, código de vestimenta y confirmación por WhatsApp, con música de fondo. Estilo elegante en azul marino y dorado, inspirado en invitaciones digitales de boda.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="puerta">
+  <div class="mono script">XV</div>
+  <p>TE INVITO A MI FIESTA</p>
+  <button class="btn" id="abrir">ABRIR INVITACIÓN</button>
+</div>
+<button id="musica" aria-label="Música" title="Música">♪</button>
+<main>
+  <section class="portada">
+    <div class="foto" id="fotoPortada"></div>
+    <div class="info">
+      <p class="mini">Mis XV años</p>
+      <h1 class="nombre script" id="nombre"></h1>
+      <div class="linea"></div>
+      <p class="fecha serif" id="fechaTexto"></p>
+      <p class="bienvenida serif" id="bienvenida"></p>
+      <div class="flecha">⌄</div>
+    </div>
+  </section>
+
+  <section class="fondo-azul rev">
+    <p class="mini">Faltan</p>
+    <h2 class="script">Cuenta regresiva</h2>
+    <div class="cuenta">
+      <div><b id="cd">0</b><span>Días</span></div>
+      <div><b id="ch">0</b><span>Horas</span></div>
+      <div><b id="cm">0</b><span>Min</span></div>
+      <div><b id="cs">0</b><span>Seg</span></div>
+    </div>
+  </section>
+
+  <section class="rev">
+    <h2 class="script">Mis momentos</h2>
+    <div class="carrusel" id="carrusel">
+      <div class="pista" id="pista"></div>
+      <button class="nav ant" id="ant" aria-label="Anterior">‹</button>
+      <button class="nav sig" id="sig" aria-label="Siguiente">›</button>
+    </div>
+    <div class="puntos" id="puntos"></div>
+  </section>
+
+  <section class="fondo-azul rev">
+    <svg class="icono" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M32 6v14M25 13h14M14 58V34l18-14 18 14v24zM26 58V42a6 6 0 0 1 12 0v16"/></svg>
+    <h2 class="script">Ceremonia religiosa</h2>
+    <p class="lugar serif" id="igNombre"></p>
+    <p class="hora serif" id="igHora"></p>
+    <p class="dir" id="igDir"></p>
+    <p style="margin-top:26px"><a class="btn" id="igMapa" target="_blank" rel="noopener">VER UBICACIÓN</a></p>
+  </section>
+
+  <section class="rev">
+    <svg class="icono" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 8h20l-4 18a6 6 0 0 1-12 0zM32 32v20M22 56h20M10 24l6 6M54 24l-6 6M14 14l4 4M50 14l-4 4"/></svg>
+    <h2 class="script">Recepción</h2>
+    <p class="lugar serif" id="saNombre"></p>
+    <p class="hora serif" id="saHora"></p>
+    <p class="dir" id="saDir"></p>
+    <p style="margin-top:26px"><a class="btn" id="saMapa" target="_blank" rel="noopener">VER UBICACIÓN</a></p>
+  </section>
+
+  <section class="fondo-azul rev">
+    <h2 class="script">Código de vestimenta</h2>
+    <div class="vestimenta">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 6l8 10 8-10 14 8-6 12-4-2v32H20V24l-4 2-6-12zM32 16l-4 6 4 4 4-4zM32 26v28"/></svg>
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 10h16l4 10H20zM28 20l-2 8 6 24 6-24-2-8M26 10l6 10 6-10"/></svg>
+    </div>
+    <p class="codigo serif" id="vestimenta"></p>
+    <p class="nota serif" id="vestNota"></p>
+  </section>
+
+  <section class="rev">
+    <h2 class="script">Confirma tu asistencia</h2>
+    <p class="dir serif" style="font-size:19px" id="rsvpTexto"></p>
+    <p style="margin-top:28px"><a class="btn solido" id="rsvp" target="_blank" rel="noopener">CONFIRMAR ASISTENCIA</a></p>
+  </section>
+
+  <section class="final rev">
+    <p class="serif" style="font-size:22px;font-style:italic;color:var(--plata);max-width:320px;margin:0 auto" id="gracias"></p>
+    <div class="linea"></div>
+    <h2 class="nombre script" id="nombreFinal"></h2>
+    <p class="fecha serif" id="fechaFinal"></p>
+    <div class="linea"></div>
+    <div class="mini" style="color:var(--oro)">XV</div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
